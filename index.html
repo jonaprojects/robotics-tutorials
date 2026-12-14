@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="description" content="An interactive beginner's course on robot motors, drivers, gears, and encoders.">
+  <title>Rotor Lab — Motors in Robotics</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to lesson</a>
+  <header class="topbar">
+    <a class="brand" href="./#brushed" aria-label="Rotor Lab, first lesson">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span>ROTOR<span class="brand-accent">LAB</span><small>ROBOTICS FIELD GUIDE</small></span>
+    </a>
+    <div class="top-progress" aria-label="Course progress">
+      <progress id="progress" value="0" max="10" aria-label="Lessons passed"></progress>
+      <span id="progress-label">0 / 10 complete</span>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <button class="mobile-nav" type="button" aria-expanded="false" aria-controls="syllabus">Course contents <span aria-hidden="true">⌄</span></button>
+      <nav id="syllabus" aria-label="Course contents"></nav>
+    </aside>
+    <main id="content" tabindex="-1"></main>
+  </div>
+  <noscript>This interactive course requires JavaScript.</noscript>
+</body>
+</html>
